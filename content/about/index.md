@@ -1,5 +1,5 @@
 +++
-date = "2020-10-20T17:45:25-09:00"
+date = "2027-01-01T01:45:25-09:00"
 title = "About Ingo Richter (me)"
 tags = ["about"]
 id = "about"
@@ -7,14 +7,19 @@ id = "about"
 
 **[Here you can find my contact information to easily import it into your address book](https://dot.cards/mklyu81dvmylbiknq63newnisvaq8koa)**
 
-I’m a software engineer at Adobe, where I’m currently working on reimagining how people share documents. Before that I built a TypeScript Analytics SDK for internal teams — which taught me a lot about how developers actually use the tools you build for them (spoiler: not always the way you intended).
 
-Over the years I’ve shipped code for ShareSheet, [Adobe XD](https://www.adobe.com/products/experience-design.html), and Photoshop Device Preview, and contributed to open-source projects like [Brackets](https://brackets.io) and [TabWrangler](https://github.com/tabwrangler/tabwrangler). More than 20 years in, I still find software genuinely interesting — which I consider a win.
+I'm Ingo. I build the shared front-end pieces other teams depend on, and I care as much about how a team builds as about what ships.
 
-I care a lot about the craft: clean code, good tooling, test automation, and the kind of process that helps teams do their best work without burning out. I’ve been a Scrum Master, led teams, and made plenty of process mistakes along the way. The lessons from the mistakes stuck the most.
+Right now I'm a lead engineer on Adobe's sharing and collaboration component. Over the past year we re-engineered it so it runs inside Photoshop, Illustrator, InDesign, Express and many more Adobe apps. Before that, I built a TypeScript analytics SDK for internal teams, and shipped code for [Adobe XD](https://www.adobe.com/products/experience-design.html), Photoshop Device Preview and ShareSheet.
 
-Outside of work, I’m into 3D printing, laser cutting, and pen plotting — there’s something satisfying about making physical things from a screen full of coordinates. I also spend time with a camera chasing light before it disappears, and out on my lovely titanium road bike convincing myself the next hill will be the last one.
+I've been writing software for over 30 years. I started with C++ desktop apps in Hamburg, worked on [Brackets](https://brackets.io) (Adobe's first open-source project), built iOS SDKs, and now work on the web platform. I'm still happiest hands-on.
 
-Coffee, obviously.
+Things I think and write about:
 
-Want to talk software, automation, or anything else? I’m genuinely interested.
+React and TypeScript at scale
+Engineering standards: fixing the system, not the symptom
+AI-assisted development, and making it a team practice instead of a personal habit
+
+Outside work I tinker: a 6502 emulator in Rust, 3D printing, laser cutting, pen plotting, electronics, photography and road cycling.
+
+You can also find me on [LinkedIn](https://www.linkedin.com/in/ingorichter/).

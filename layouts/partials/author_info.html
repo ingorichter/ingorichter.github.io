@@ -1,0 +1,6 @@
+{{ with site.Params.author.postBio }}
+  <section class="author-info">
+    {{ . | markdownify }}
+    <p><a href="{{ "about/" | relURL }}">More about me</a></p>
+  </section>
+{{ end }}

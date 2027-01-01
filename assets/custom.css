@@ -273,3 +273,14 @@ figure > .img-download {
   font-size: var(--fs-small);
   text-align: center;
 }
+
+.author-info {
+  margin: 2rem 0;
+  padding: 0 1rem;
+  background-color: var(--accent-bg);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--standard-border-radius);
+}
+.author-info > :first-child {
+  margin-top: 1rem;
+}

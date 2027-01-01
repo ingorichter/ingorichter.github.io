@@ -64,6 +64,8 @@ fediverse = "@ingorichter@mastodon.social"
 location = "Greater Bay Area"
 bio = "simple is harder than complex"
 paragraph = "I help people create remarkable things. Focus on the customer and quality. Opinions are my own. Photography is my other passion."
+# Shown below every post (layouts/partials/author_info.html). Markdown allowed.
+postBio = "I'm Ingo, a lead engineer at Adobe. I build the shared front-end pieces many teams depend on, most recently the sharing component inside Photoshop, Illustrator, InDesign and Express. After 30+ years of writing software, I'm still happiest hands-on, at work and with side projects like a 6502 emulator in Rust."
 
 [menus]
 [[menus.main]]
