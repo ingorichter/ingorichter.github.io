@@ -1,5 +1,17 @@
 /* @link https://utopia.fyi/space/calculator?c=400,16,1.333,1240,26,1.2,5,2,&s=0.75|0.5|0.25,1.5|2|3|4|6,s-l&g=s,l,xl,12 */
 
+:root {
+  --accent: #A84300;
+  --accent-hover: oklch(from var(--accent) calc(l - 0.08) c h);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --accent: #E87932;
+    --accent-hover: oklch(from var(--accent) calc(l + 0.08) c h);
+  }
+}
+
 @layer base {
   :root {
     /* Space 3xs: 4px → 7px */
@@ -167,6 +179,12 @@ ul.post-list {
 
 section {
   clear: both;
+
+  &.recent-posts ul.post-list li a {
+    text-decoration: underline;
+    text-decoration-thickness: 0.08em;
+    text-underline-offset: 0.15em;
+  }
   padding: var(--space-s);
 
   &.jumbo {
