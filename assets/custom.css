@@ -2,13 +2,13 @@
 
 :root {
   --accent: #A84300;
-  --accent-hover: #873500;
+  --accent-hover: oklch(from var(--accent) calc(l - 0.08) c h);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     --accent: #E87932;
-    --accent-hover: #F4A261;
+    --accent-hover: oklch(from var(--accent) calc(l + 0.08) c h);
   }
 }
 
